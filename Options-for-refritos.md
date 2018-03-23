@@ -15,6 +15,7 @@
       * Each worker can only handle a single task(right?) This means we're running a lot of containers even if they aren't utilized.
       * Hard to reason about where a job is in the process.
       * Many codebases to reason about/manage
+      * We need to manage splitting/merging shards to avoid the resource limits.
 
 1. A router - using SQS.
     * Advantage:
