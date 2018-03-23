@@ -37,6 +37,8 @@
     * Disadvantage:
       * Doesn't seem to have a routing facility. Could use step-functions to overcome this.
       * Vendor lock in. It looks like doing complex things -> Step Functions -> Lambda.
+    * Examples:
+      * [AWS Batch Genomics](https://github.com/aws-samples/aws-batch-genomics)
 
 1. Storm/Heron (https://twitter.github.io/heron/)
     * Advantage:
