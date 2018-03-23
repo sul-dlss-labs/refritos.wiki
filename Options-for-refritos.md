@@ -6,7 +6,7 @@
 
 **Question**: Does a worker know how to do all the tasks or just one specific task.  If all the tasks, it may be harder to develop because of lots of dependencies. It might be easier to deploy, because there is only one codebase to manage.
 
-1. Kinesis jobs, chained. Each job would publish a message to a Kinesis stream upon exiting.  
+1. Kinesis jobs, chained. Each job would publish a message to a Kinesis stream upon exiting.  Subsequent jobs subscribe to those emitted messages.
     * Advantages:
       * Simple. We don't have to build anything
       * Changes to a task only affect the workers who run the task.
