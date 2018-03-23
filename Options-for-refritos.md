@@ -17,6 +17,7 @@
       * Many codebases to reason about/manage
       * We need to manage splitting/merging shards to avoid the resource limits.
       * We need to workaround the 24h message expiry period.
+      * Relatively heavy containers to support JVM and KCL.
 
 1. A central controller/router app - using SQS.
     * Advantage:
