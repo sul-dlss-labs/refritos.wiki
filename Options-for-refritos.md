@@ -17,7 +17,7 @@
       * Many codebases to reason about/manage
       * We need to manage splitting/merging shards to avoid the resource limits.
 
-1. A router - using SQS.
+1. A central controller/router app - using SQS.
     * Advantage:
       * Not terribly difficult. We know how to build this. It is similar to SDR2 infrastructure.
       * Could have a centrally managed DAG.
