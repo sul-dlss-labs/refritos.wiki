@@ -2,7 +2,6 @@
 
 **Challenge**: How do we keep track of the state, given that upon exiting one step, it could route to one of many exit edges on the DAG.  
 
-**Question**: How could we trigger jobs that happen once they are deposited/updated in TACO?
 
 **Question**: Does a worker know how to do all the tasks or just one specific task.  If all the tasks, it may be harder to develop because of lots of dependencies. It might be easier to deploy, because there is only one codebase to manage.
 
