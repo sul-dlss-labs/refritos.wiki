@@ -36,6 +36,7 @@
       * Can take advantage of market pricing for CPUs.
     * Disadvantage:
       * Doesn't seem to have a routing facility. Could use step-functions to overcome this.
+      * Vendor lock in. It looks like doing complex things -> Step Functions -> Lambda.
 
 1. Storm/Heron (https://twitter.github.io/heron/)
     * Advantage:
