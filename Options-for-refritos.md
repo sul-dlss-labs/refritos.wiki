@@ -44,6 +44,7 @@
       * Centrally managed DAG.
       * Automatically passes jobs out to workers.
       * Build for big data. Well tested.
+      * Built in metrics
     * Disadvantage:
       * Limited to JVM or Python for jobs
       * Not part of AWS. Would require deployment on EC2 -- more maintenance intensive.
