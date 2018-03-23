@@ -16,6 +16,7 @@
       * Hard to reason about where a job is in the process.
       * Many codebases to reason about/manage
       * We need to manage splitting/merging shards to avoid the resource limits.
+      * We need to workaround the 24h message expiry period.
 
 1. A central controller/router app - using SQS.
     * Advantage:
